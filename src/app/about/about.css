@@ -1,0 +1,46 @@
+.about-container {
+  margin-top: 30px;
+  font-family: "Orbitron", sans-serif;
+}
+
+/* Neon Title Glow */
+.about-container h1 {
+  color: #39ff14;
+  text-shadow: 0 0 6px rgba(57, 255, 20, 0.8),
+               0 0 12px rgba(57, 255, 20, 0.6),
+               0 0 20px rgba(57, 255, 20, 0.4);
+  font-weight: bold;
+}
+
+/* Neon Styled Cards */
+.zzz-card {
+  background: linear-gradient(145deg, #0a0a0a, #111);
+  border: 2px solid #39ff14;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 0 20px rgba(57, 255, 20, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.zzz-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 25px rgba(57, 255, 20, 0.6);
+}
+
+.zzz-card h3 {
+  color: #39ff14;
+  text-shadow: 0 0 6px rgba(57, 255, 20, 0.8);
+  margin-bottom: 15px;
+}
+
+.zzz-card p,
+.zzz-card li {
+  color: #e0e0e0;
+  line-height: 1.6;
+}
+
+.zzz-card i {
+  color: #39ff14;
+  margin-right: 6px;
+  text-shadow: 0 0 6px rgba(57, 255, 20, 0.8);
+}
